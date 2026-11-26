@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CPG Fund Due Diligence Form — template</title>
+<meta name="description" content="The questions a CPG fund asks a brand in first-pass diligence. Read it, fill it, copy it.">
+<meta property="og:title" content="CPG Fund Due Diligence Form — template">
+<meta property="og:description" content="The questions a CPG fund asks a brand in first-pass diligence. Read it, fill it, copy it.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<style>
+  :root{
+    --ink:#1d1f25; --muted:#5b616e; --line:#e3e5ea; --field:#d6d9df;
+    --req:#b10f41; --blue:#166ee1; --bg:#fff; --bar:#f6f7f9;
+    --font:-apple-system,BlinkMacSystemFont,"Inter","Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.55}
+  .bar{background:var(--bar);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+  .bar-in{max-width:1560px;margin:0 auto;padding:10px 28px;display:flex;gap:12px 20px;align-items:center;flex-wrap:wrap}
+  .bar p{margin:0;font-size:13.5px;color:var(--muted);flex:1 1 320px}
+  .bar b{color:var(--ink);font-weight:600}
+  .acts{display:flex;gap:8px;flex-wrap:wrap}
+  .btn{font:inherit;font-size:13.5px;font-weight:500;padding:7px 12px;border-radius:6px;border:1px solid var(--field);background:#fff;color:var(--ink);cursor:pointer;text-decoration:none;display:inline-block;line-height:1.3}
+  .btn:hover{background:#f1f2f5}
+  .btn.done{border-color:#20a45a;color:#12703b}
+  main{max-width:1560px;margin:0 auto;padding:56px 28px 80px}
+  .logo{display:flex;align-items:center;gap:14px;margin-bottom:64px;color:var(--ink)}
+  .logo span{font-size:15px;font-weight:700;letter-spacing:.32em}
+  h1{font-size:34px;line-height:1.2;font-weight:700;letter-spacing:-.02em;margin:0 0 12px}
+  .lede{color:#3d4250;margin:0 0 28px;max-width:1480px}
+  hr{border:0;border-top:1px solid var(--line);margin:40px 0 44px}
+  h2{font-size:20px;font-weight:700;letter-spacing:-.01em;margin:0 0 26px}
+  .intro{margin:-4px 0 30px;color:var(--ink)}
+  .grid{display:grid;gap:22px 16px;grid-template-columns:repeat(4,minmax(0,1fr))}
+  .f{grid-column:1/-1;display:flex;flex-direction:column;min-width:0}
+  .f.q{grid-column:span 1}
+  .f.h{grid-column:span 2}
+  label{font-weight:500;font-size:16px;margin-bottom:8px}
+  .r{color:var(--req);font-weight:700;margin-left:3px}
+  .help{color:var(--muted);margin:0 0 10px}
+  .f.h .help{flex:1}
+  input[type=text],input[type=email],input[type=url],textarea,select{
+    font:inherit;color:var(--ink);width:100%;border:1px solid var(--field);border-radius:6px;background:#fff;
+    padding:9px 12px;min-height:40px;box-shadow:0 1px 2px rgba(0,0,0,.06);outline:0}
+  textarea{min-height:92px;resize:vertical;display:block}
+  input:focus,textarea:focus,select:focus{border-color:var(--blue);box-shadow:0 0 0 2px rgba(22,110,225,.25)}
+  select{appearance:none;-webkit-appearance:none;padding-right:38px;
+    background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%235b616e' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 14px center}
+  .drop{border:1px solid var(--field);border-radius:6px;min-height:80px;display:flex;align-items:center;justify-content:center;gap:10px;color:var(--muted);cursor:pointer;box-shadow:0 1px 2px rgba(0,0,0,.06);padding:14px;text-align:center;font-weight:400;margin:0}
+  .drop:hover,.drop.over{background:#f6f8fc;border-color:var(--blue)}
+  .drop input{position:absolute;opacity:0;width:1px;height:1px}
+  .foot{display:flex;justify-content:space-between;align-items:center;margin-top:60px;gap:16px;flex-wrap:wrap}
+  .clear{background:none;border:0;font:inherit;color:var(--blue);cursor:pointer;display:flex;align-items:center;gap:10px;padding:8px 6px}
+  .submit{font:inherit;font-weight:600;background:#1d1f25;color:#fff;border:0;border-radius:6px;padding:9px 16px;cursor:pointer}
+  .submit:hover{background:#000}
+  .note{margin-top:22px;padding:14px 16px;border:1px solid var(--line);border-radius:8px;background:var(--bar);color:#3d4250;display:none}
+  .note.on{display:block}
+  .tail{margin-top:56px;font-size:13.5px;color:var(--muted)}
+  @media (max-width:900px){
+    .f.q{grid-column:span 2}
+    .f.h{grid-column:1/-1}
+    .f.h .help{flex:none}
+  }
+  @media (max-width:560px){
+    main{padding:32px 16px 60px}
+    .bar-in{padding:10px 16px}
+    .logo{margin-bottom:40px}
+    h1{font-size:27px}
+    .f.q{grid-column:1/-1}
+  }
+</style>
+</head>
+<body>
+
+<div class="bar">
+  <div class="bar-in">
+    <p><b>Template.</b> Recreated from a diligence form a CPG fund sends to brands. Nothing you type here is sent or saved anywhere.</p>
+    <div class="acts">
+      <button class="btn" id="copyQ" type="button">Copy questions</button>
+      <button class="btn" id="copyA" type="button">Copy with my answers</button>
+      <a class="btn" href="index.html" download="cpg-fund-diligence-form.html">Download HTML</a>
+    </div>
+  </div>
+</div>
+
+<main>
+  <div class="logo" aria-hidden="true">
+    <svg width="50" height="32" viewBox="0 0 50 32" fill="currentColor">
+      <circle cx="3" cy="29" r="2.2"/><circle cx="3" cy="21" r="2.2"/><circle cx="10" cy="24" r="2.2"/>
+      <circle cx="11" cy="15" r="2.2"/><circle cx="18" cy="18" r="2.2"/><circle cx="19" cy="9" r="2.2"/>
+      <circle cx="25" cy="3" r="2.2"/><circle cx="27" cy="12" r="2.2"/><circle cx="33" cy="10" r="2.2"/>
+      <circle cx="35" cy="19" r="2.2"/><circle cx="41" cy="17" r="2.2"/><circle cx="42" cy="25" r="2.2"/><circle cx="47" cy="29" r="2.2"/>
+    </svg>
+    <span>YOUR FUND NAME</span>
+  </div>
+
+  <h1>CPG Fund Due Diligence Form</h1>
+  <p class="lede">This form gathers what we need for first-pass due diligence and a clear picture of your brand's traction and sales channels today.</p>
+  <p class="lede">Fill in each section as accurately and completely as you can. Early-stage or working from projections is fine, just say so. The fuller and more transparent the answers, the faster we can run diligence and move the conversation on.</p>
+
+  <form id="form" novalidate>
+    <hr>
+    <section>
+      <h2>Basic Company Information</h2>
+      <div class="grid">
+        <div class="f q"><label for="a1">Company Name<span class="r">*</span></label><input id="a1" type="text" required></div>
+        <div class="f q"><label for="a2">Founder First Name<span class="r">*</span></label><input id="a2" type="text" required></div>
+        <div class="f q"><label for="a3">Founder Last Name<span class="r">*</span></label><input id="a3" type="text" required></div>
+        <div class="f q"><label for="a4">Founder Email<span class="r">*</span></label><input id="a4" type="email" required></div>
+
+        <div class="f"><label for="a5">2026 YTD Total Sales<span class="r">*</span></label>
+          <p class="help">Actual 2026 year-to-date sales across every channel. Leave out projected full-year revenue.</p>
+          <input id="a5" type="text" required></div>
+
+        <div class="f"><label for="a6">Dataroom Link</label>
+          <p class="help">A link to your dataroom, if you have one.</p>
+          <input id="a6" type="url"></div>
+
+        <div class="f"><label for="a7">2027 Total Projected Revenue<span class="r">*</span></label>
+          <p class="help">Projected 2027 revenue across ALL channels.</p>
+          <input id="a7" type="text" required></div>
+      </div>
+    </section>
+
+    <hr>
+    <section>
+      <h2>DTC | Online Website Information &amp; Strategy</h2>
+      <p class="intro">This section is only about your <b>direct-to-consumer (DTC) website</b>, not Amazon, retail or other third-party channels. Tell us in detail how the site performs, your strategy and the customer experience: traffic, conversion rates, marketing, checkout flow, and any distinctive features or technology you have built in. We want to understand how your own site works as a sales engine, a brand touchpoint and a growth channel.</p>
+      <div class="grid">
+        <div class="f"><label for="b1">2026 YTD D2C Sales<span class="r">*</span></label>
+          <p class="help">Actual 2026 year-to-date direct-to-consumer sales through your owned website ONLY (no Amazon DTC storefront). Exclude wholesale, retail and B2B.</p>
+          <input id="b1" type="text" required></div>
+
+        <div class="f h"><label for="b2">2025 Online Website Ad Spend Budget<span class="r">*</span></label>
+          <p class="help">Your 2025 advertising budget, specifically the part aimed at driving sales through your website.</p>
+          <input id="b2" type="text" required></div>
+        <div class="f h"><label for="b3">2026 Online Website Ad Spend Budget<span class="r">*</span></label>
+          <p class="help">Your 2026 advertising budget, specifically the part aimed at driving sales through your website.</p>
+          <input id="b3" type="text" required></div>
+
+        <div class="f" data-type="file"><label for="b4">Online Sales Verification | Screenshot(s)<span class="r">*</span></label>
+          <p class="help">Screenshots that verify the last 12 months of online sales on your DTC platform (e.g. Shopify, Shopline, WooCommerce, Wix).</p>
+          <label class="drop" id="drop">
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="9" r="7.5"/><path d="M9 5.5v6.5M6.3 9.5L9 12l2.7-2.5"/></svg>
+            <span id="dropText">Drop files here or click to browse</span>
+            <input id="b4" type="file" multiple accept="image/*,.pdf">
+          </label></div>
+
+        <div class="f h"><label for="b5">DTC Website Performance<span class="r">*</span></label>
+          <p class="help">Key performance metrics for your website: LTV:CAC ratio, repeat purchase rate, ROAS, and anything else that shows how well your DTC funnel works.</p>
+          <textarea id="b5" required></textarea></div>
+        <div class="f h"><label for="b6">List current DTC tools/platforms you're using<span class="r">*</span></label>
+          <p class="help">The tools you run your DTC business on: email/SMS (e.g. Klaviyo, Attentive), e-commerce platform (e.g. Shopify, WooCommerce), analytics (e.g. GA4, Triple Whale), fulfillment (e.g. ShipBob, Loop Returns).</p>
+          <textarea id="b6" required></textarea></div>
+
+        <div class="f"><label for="b7">2027 Projected Online Website GMV<span class="r">*</span></label>
+          <p class="help">Projected 2027 sales volume through your website. Leave out other online channels such as Amazon.</p>
+          <input id="b7" type="text" required></div>
+      </div>
+    </section>
+
+    <hr>
+    <section>
+      <h2>B2B | Online Website Information &amp; Strategy</h2>
+      <div class="grid">
+        <div class="f" data-type="select"><label for="c1">Do you sell B2B online through your website?<span class="r">*</span></label>
+          <p class="help">Do you offer <b>business-to-business (B2B) sales directly through your website</b> (e.g. wholesale portals, bulk order forms, custom quote tools)? We mean: can another business place an order or request pricing online without a sales rep or an offline process.</p>
+          <select id="c1" required><option value=""></option><option>Yes</option><option>No</option></select></div>
+
+        <div class="f"><label for="c2">2026 Online B2B GMV<span class="r">*</span></label>
+          <p class="help">If applicable, the total value of bulk/wholesale orders other businesses placed online in 2026.</p>
+          <input id="c2" type="text" required></div>
+
+        <div class="f"><label for="c3">Projected 2027 Online B2B GMV<span class="r">*</span></label>
+          <p class="help">If applicable, the total projected value of bulk/wholesale orders other businesses will place online in 2027.</p>
+          <input id="c3" type="text" required></div>
+      </div>
+    </section>
+
+    <div class="foot">
+      <button class="clear" type="reset">
+        <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9a6 6 0 1 0 1.9-4.4"/><path d="M3 3v3.2h3.2"/></svg>
+        Clear form</button>
+      <button class="submit" type="submit">Submit</button>
+    </div>
+    <div class="note" id="note" role="status"></div>
+  </form>
+
+  <p class="tail">A template for founders and funds. Not affiliated with any fund, and it does not collect anything. Use "Copy questions" to paste it into your own form tool or doc.</p>
+</main>
+
+<script>
+(function(){
+  var form=document.getElementById('form'), note=document.getElementById('note');
+  function txt(el){return el?el.textContent.replace(/\s+/g,' ').trim():''}
+
+  function build(withAnswers){
+    var out=['# '+txt(document.querySelector('h1')),''];
+    document.querySelectorAll('.lede').forEach(function(p){out.push(txt(p),'')});
+    form.querySelectorAll('section').forEach(function(s){
+      out.push('## '+txt(s.querySelector('h2')),'');
+      var intro=s.querySelector('.intro'); if(intro) out.push(txt(intro),'');
+      s.querySelectorAll('.f').forEach(function(f){
+        var lab=f.querySelector('label'), req=!!lab.querySelector('.r');
+        var name=txt(lab).replace(/\*$/,'').trim();
+        var kind=f.dataset.type==='file'?' (file upload)':f.dataset.type==='select'?' (Yes / No)':f.querySelector('textarea')?' (long answer)':'';
+        out.push('**'+name+'**'+(req?' (required)':'')+kind);
+        var h=f.querySelector('.help'); if(h) out.push(txt(h));
+        if(withAnswers){
+          var c=f.querySelector('input,textarea,select'), v='';
+          if(c.type==='file'){v=Array.prototype.map.call(c.files,function(x){return x.name}).join(', ')}
+          else v=c.value.trim();
+          out.push('> '+(v?v.replace(/\n/g,'\n> '):'—'));
+        }
+        out.push('');
+      });
+    });
+    return out.join('\n').trim()+'\n';
+  }
+
+  function copy(text,btn){
+    function ok(){var o=btn.textContent;btn.textContent='Copied';btn.classList.add('done');
+      setTimeout(function(){btn.textContent=o;btn.classList.remove('done')},1600)}
+    function fallback(){var t=document.createElement('textarea');t.value=text;t.style.position='fixed';t.style.opacity='0';
+      document.body.appendChild(t);t.select();try{document.execCommand('copy');ok()}catch(e){}document.body.removeChild(t)}
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(ok,fallback)}else fallback();
+  }
+  window.__buildForm=build;
+  document.getElementById('copyQ').addEventListener('click',function(){copy(build(false),this)});
+  document.getElementById('copyA').addEventListener('click',function(){copy(build(true),this)});
+
+  var drop=document.getElementById('drop'), file=document.getElementById('b4'), dt=document.getElementById('dropText');
+  function names(){dt.textContent=file.files.length?Array.prototype.map.call(file.files,function(x){return x.name}).join(', '):'Drop files here or click to browse'}
+  file.addEventListener('change',names);
+  ['dragover','dragenter'].forEach(function(e){drop.addEventListener(e,function(ev){ev.preventDefault();drop.classList.add('over')})});
+  ['dragleave','drop'].forEach(function(e){drop.addEventListener(e,function(ev){ev.preventDefault();drop.classList.remove('over')})});
+  drop.addEventListener('drop',function(ev){try{file.files=ev.dataTransfer.files}catch(e){}names()});
+
+  form.addEventListener('submit',function(ev){
+    ev.preventDefault();
+    var missing=form.querySelectorAll(':invalid').length;
+    note.textContent=(missing?missing+' required field'+(missing>1?'s are':' is')+' still empty. ':'All required fields are filled. ')+
+      'This is a template, so nothing was sent. Use "Copy with my answers" at the top to take your answers with you.';
+    note.classList.add('on');
+  });
+  form.addEventListener('reset',function(){note.classList.remove('on');setTimeout(names,0)});
+})();
+</script>
+</body>
+</html>
